@@ -1,2 +1,2 @@
-# dl_demo
-about deep learning dmeo
+# python_demo
+about python test and deep learning dmeo
